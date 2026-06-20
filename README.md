@@ -1,0 +1,3 @@
+# JBOI
+
+Initial repository setup.
