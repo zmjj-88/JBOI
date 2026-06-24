@@ -1,1 +1,4 @@
 .codex-tools/
+*.exe
+__pycache__/
+*.py[cod]

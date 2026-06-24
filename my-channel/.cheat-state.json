@@ -1,0 +1,46 @@
+﻿{
+    "schema_version":  "1.4",
+    "skill_version":  "1.0.0",
+    "rubric_version":  "v0",
+    "account_name":  "Codex 自救日记",
+    "positioning":  "腰突在家休养，从零学习 Codex，记录一个普通人怎么用 AI 学技能、做项目、重新找方向。",
+    "content_form":  "tutorial-builder",
+    "typical_duration_seconds":  30,
+    "target_publish_cadence_days":  null,
+    "rubric_form_mismatch":  true,
+    "benchmark_status":  "pending",
+    "benchmark_name":  null,
+    "benchmark_sample_count":  0,
+    "baseline_plays":  null,
+    "calibration_samples":  0,
+    "data_collection":  "manual",
+    "pool_status":  "none",
+    "data_layer":  "markdown",
+    "hooks_installed":  false,
+    "enabled_trend_sources":  [
+                                  "manual-paste"
+                              ],
+    "enabled_perf_adapters":  [
+
+                              ],
+    "last_bump_at":  null,
+    "last_bump_self_audited":  false,
+    "last_published_at":  "2026-06-22T22:20:00+08:00",
+    "last_published_file":  "C:\\Users\\张叽叽\\Desktop\\git\\my-channel\\videos\\20260622_2220_6月22日我决定从零开始学codex\\report.md",
+    "last_retro_at":  "2026-06-24T00:00:00+08:00",
+    "last_trends_run_at":  null,
+    "last_trends_added_count":  0,
+    "last_prediction_self_scored":  false,
+    "last_self_scored_at":  null,
+    "consecutive_directional_errors":  [
+
+                                       ],
+    "pending_retros":  [
+
+                       ],
+    "shoots":  [
+
+               ],
+    "in_progress_session":  null,
+    "initialized_at":  "2026-06-21T12:47:03+08:00"
+}
